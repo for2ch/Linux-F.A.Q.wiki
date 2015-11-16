@@ -9,15 +9,15 @@
 
 ####Какой дистрибутив Linux самый лучший?
 
-Лучшего нет. Начни с [Mint](https://linuxmint.com), [OpenSuse](https://ru.opensuse.org) или [Manjaro](https://manjaro.github.io).  Когда освоишь их, можешь попробовать [ArchLinux](https://www.archlinux.org).([пояснение](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/%D0%94%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D0%B8%D0%B2%D1%8B.md))
+Лучшего нет. Начни с [Mint](https://linuxmint.com), [OpenSuse](https://ru.opensuse.org) или [Manjaro](https://manjaro.github.io).  Когда освоишь их, можешь попробовать [ArchLinux](https://www.archlinux.org).([пояснение](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9A%D0%B0%D0%BA%D0%BE%D0%B9-%D0%B4%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D0%B8%D0%B2-%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C))
 
 ####Какой дистрибутив самый быстрый?
 
-Все примерно одинаковы. Можешь попробовать заменить DE или WM ([пояснение](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/%D0%9E%20DE%20%D0%B8%20WM.md)). Если этого недостаточно, то попробуй собрать/скомпиллировать программы под свою систему. Проще всего это делается в дистрибутиве [Gentoo](https://www.gentoo.org/)([ман](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/Gentoo.md)), но при желании, возможно в любом.
+Все примерно одинаковы. Можешь попробовать заменить DE или WM ([пояснение](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9A%D0%B0%D0%BA-%D1%83%D1%81%D0%BA%D0%BE%D1%80%D0%B8%D1%82%D1%8C-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%83)). Если этого недостаточно, то попробуй собрать/скомпиллировать программы под свою систему. Проще всего это делается в дистрибутиве [Gentoo](https://www.gentoo.org/), но при желании, возможно в любом.
 
 ####Что делать, если всё зависло?
 
-Нажми `Alt+PrtScr+k`. Графическая оболочка перезапустится ([пояснение](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/Magic%20in%20SysRQ.md)).
+Нажми `Alt+PrtScr+k`. Графическая оболочка перезапустится ([пояснение](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%95%D1%81%D0%BB%D0%B8-%D0%B2%D1%81%D1%91-%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%BB%D0%BE)).
 
 ####Как писать по-русски?
 
@@ -29,13 +29,13 @@
 
 Да. Рекомендуемые дистрибутивы могут сделать это автоматически.
 
-Если хочешь сам, то ознакомься вот с этой ([инструкцией](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BF%D0%BE%20%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B5%20%D1%81%20EFI.md)).
+Если хочешь сам, то ознакомься вот с этой ([инструкцией](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9A%D0%B0%D0%BA-%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%BD%D0%B0-EFI)).
 
 ####Как разбить диск.
 
 1. Автоматически
 
-2. Вручную. Например так([пояснение](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%82%D0%BA%D0%B0.md)).
+2. Вручную. Например так([пояснение](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9A%D0%B0%D0%BA-%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D1%82%D1%8C-%D0%B4%D0%B8%D1%81%D0%BA)).
 
 | Раздел        | Размер        | ФС          |
 | ------------- | ------------- | ----------- |
@@ -45,7 +45,7 @@
 
 ####Нужен ли swap (файл подкачки)
 
-Да. 4Гб.([Пояснение](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/swap.md))
+Да. 4Гб.([Пояснение](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9D%D1%83%D0%B6%D0%B5%D0%BD-%D0%BB%D0%B8-swap))
 
 ####Нужна программа.
 
