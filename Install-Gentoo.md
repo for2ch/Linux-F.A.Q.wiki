@@ -42,8 +42,26 @@
 
 `mount --rbind /sys /mnt/gentoo/sys`
 
-`mount --make-rslave /mnt/gentoo/sys`
-
 `mount --rbind /dev /mnt/gentoo/dev`
 
+`rm /dev/shm && mkdir /dev/shm`
+
+`mount -t tmpfs -o nosuid,nodev,noexec shm /dev/shm`
+
+`chmod 1777 /dev/shm`
+
+Если планируешь использовать systemD, что не очень рекоммендуется, выполни также
+
+`mount --make-rslave /mnt/gentoo/sys`
+
 `mount --make-rslave /mnt/gentoo/dev`
+
+Теперь можно перейти непосредственно в распакованную систему при помощи `chroot`.
+
+`chroot /mnt/gentoo /bin/bash`
+
+`source /etc/profile`
+
+Готово, теперь ты "внутри" генты.
+
+# Предварительная настройка системы
