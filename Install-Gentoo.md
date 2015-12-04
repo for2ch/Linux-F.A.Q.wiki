@@ -37,8 +37,8 @@
 Прежде всего, скопируй `resolv.conf`, чтобы у тебя не пропал интернет `cp -L /etc/resolv.conf /mnt/gentoo/etc/`
 
 И выполни следующие строки от рута, которые нужным образом примонтируют необходимые "псевдо ФС" для корректной работы генты.
->`mount -t proc proc /mnt/gentoo/proc`
->`mount --rbind /sys /mnt/gentoo/sys`
->`mount --make-rslave /mnt/gentoo/sys`
->`mount --rbind /dev /mnt/gentoo/dev`
->`mount --make-rslave /mnt/gentoo/dev`
+`mount -t proc proc /mnt/gentoo/proc`
+`mount --rbind /sys /mnt/gentoo/sys`
+`mount --make-rslave /mnt/gentoo/sys`
+`mount --rbind /dev /mnt/gentoo/dev`
+`mount --make-rslave /mnt/gentoo/dev`
