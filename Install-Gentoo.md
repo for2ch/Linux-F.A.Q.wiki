@@ -186,4 +186,4 @@ rc-update`,
 
 По окончании переходим в `/usr/share/linux` и запускаем конфигуратор.
 
-`cd /usr/src/lixnux && make manuconfig`
+`cd /usr/src/lixnux && make menuconfig`
