@@ -179,3 +179,11 @@ rc-update`,
 # Собираем ядро
 
 Прежде всего, не используй `genkernel`. Вообще. Он делает кривые, жирные ядра, которые ещё и не пересоберёшь нормально. Об `efistab` и прочих плюшках и вовсе забыть можно.
+
+Делаем `cat "sys-kernel/gentoo-sources testing" > /etc/portage/package.use/gentoo-sources` и устанавливаем ядро
+
+`emerge gentoo-sources`.
+
+По окончании переходим в `/usr/share/linux` и запускаем конфигуратор.
+
+`cd /usr/src/lixnux && make manuconfig`
