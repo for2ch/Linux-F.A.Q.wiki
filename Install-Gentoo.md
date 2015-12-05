@@ -105,7 +105,7 @@
 
 | диск          | точка монтирования        | ФС          | параметры | параметры
 | ------------- | -------------             | ----------- | ---------| ---------
-| `/dev/sda1`   | /boot                     | FAT32       | defaults, noatime | 0 2
+| `/dev/sda1`   | /boot                     | vfat       | defaults, noatime | 0 2
 | `/dev/sda2`   | /                         | f2fs        | defaults | 0 1
 | `/dev/sdb1`   | /home                     | btrfs       | default | 0 1
 | tmpfs         | /tmp                      | tmpfs       | noatime,nodiratime,size=8G| 0 0
