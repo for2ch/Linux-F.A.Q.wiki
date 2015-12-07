@@ -234,10 +234,15 @@ rc-update`,
 `nano -w /etc/polkit-1/rules.d/10-udisks.rules`
 
 >polkit.addRule(function(action, subject) {
+
 >    if (action.id == "org.freedesktop.udisks2.filesystem-mount" &&
+
 >        subject.user == "имя_юзера") {
+
 >        return "yes";
+
 >    }
+
 >});
 
 Можешь перезагружаться в систему.
