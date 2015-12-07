@@ -257,3 +257,23 @@ rc-update`,
 * `cat "[[ $(tty) = "/dev/tty1" ]] && exec startx" > ~/.bash_profile`
 
 Но делай это только когда твоё окружение уже работает и запускается.
+
+## (опционально) Установка DE
+
+Допустим, ты хочешь `cinnamon`. Установи иксы
+
+`emerge xorg-server`
+
+и сам циннамон
+
+`emerge cinnamon`
+
+Добавь в автозагрузку демонов `dbus` и `consolekit`
+
+`rc-update add dbus default && rc-update add consolekit default` 
+
+пропиши цинамон как де для иксов
+
+`cat exec cinnamon-session > ~/.xinitrc`
+
+Готово. По `start`x должен запуститься данный DE. Можешь включать автологин, как написано выше.
