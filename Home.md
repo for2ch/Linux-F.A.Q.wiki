@@ -6,6 +6,7 @@
 #### Подробная информация по ссылкам справа
 #### Не забудь прочитать [памятку](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BA%D0%B0)
 
+![never forget](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/pictures/pnier.png)
 
 ####Какой дистрибутив Linux самый лучший?
 
