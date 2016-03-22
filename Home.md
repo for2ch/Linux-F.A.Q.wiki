@@ -6,8 +6,6 @@
 #### Подробная информация по ссылкам справа
 #### Не забудь прочитать [памятку](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BA%D0%B0)
 
-![never forget](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/pictures/pnier.png)
-
 ####Какой дистрибутив Linux самый лучший?
 
 Лучшего нет. Начни с [Mint](https://linuxmint.com), [OpenSuse](https://ru.opensuse.org) или [Manjaro](https://manjaro.github.io).  Когда освоишь их, можешь попробовать [ArchLinux](https://www.archlinux.org).([пояснение](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9A%D0%B0%D0%BA%D0%BE%D0%B9-%D0%B4%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D0%B8%D0%B2-%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C))
@@ -80,3 +78,5 @@
 ####Здесь нет ответа.
 
 Пожалуй, самый лучший набор инструкций на все случаи жизни есть на [Арчевики](https://wiki.archlinux.org/) и её [русском варианте](https://wiki.archlinux.org/index.php/Main_page_(Русский)). Попробуй поискать там или спросить в треде, для этого он и создан.
+
+![never forget](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/pictures/pnier.png)
