@@ -78,5 +78,3 @@
 ####Здесь нет ответа.
 
 Пожалуй, самый лучший набор инструкций на все случаи жизни есть на [Арчевики](https://wiki.archlinux.org/) и её [русском варианте](https://wiki.archlinux.org/index.php/Main_page_(Русский)). Попробуй поискать там или спросить в треде, для этого он и создан.
-
-![never forget](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/pictures/pnier.png)
