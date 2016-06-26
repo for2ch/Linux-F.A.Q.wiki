@@ -8,8 +8,7 @@
 
 ####Какой дистрибутив Linux самый лучший?
 
-Лучшего нет. Начни с [Mint](https://linuxmint.com), [OpenSuse](https://ru.opensuse.org) или [Manjaro](https://manjaro.github.io).  Когда освоишь их, можешь попробовать [ArchLinux](https://www.archlinux.org).([пояснение](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9A%D0%B0%D0%BA%D0%BE%D0%B9-%D0%B4%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D0%B8%D0%B2-%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C))
-
+Лучшего нет. Начни с [Arch](https://www.archlinux.org/), [Fedora](https://getfedora.org/) или [Debian](https://www.debian.org/).  Когда освоишь их, можешь попробовать [Gentoo GNU/Linux](https://www.gentoo.org/).
 Для относительно слабых/старых ПК может подойти [PuppyRus](http://www.puppyrus.org/).
 
 ####Какой дистрибутив самый быстрый?
