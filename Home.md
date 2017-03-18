@@ -8,10 +8,9 @@
 
 ####Какой дистрибутив Linux самый лучший?
 
-Лучшего нет. Начни с [Linux Mint](http://mintlinux.ru/), [OpenSuse](https://ru.opensuse.org) или [Fedora] (https://getfedora.org/).  Когда освоишь их, можешь попробовать [ArchLinux](https://www.archlinux.org) или [Gentoo](https://gentoo.org/). ([Пояснение](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/%D0%94%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D0%B8%D0%B2%D1%8B.md))
+Лучшего нет. Начни с [Linux Mint](http://mintlinux.ru/), [Void Linux](http://www.voidlinux.eu/), [OpenSuse](https://ru.opensuse.org) или [Fedora] (https://getfedora.org/).  Когда освоишь их, можешь попробовать [ArchLinux](https://www.archlinux.org) или [Gentoo](https://gentoo.org/). ([Пояснение](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/%D0%94%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D0%B8%D0%B2%D1%8B.md))
 
-Для относительно слабых/старых ПК может подойти [Puppy Linux](http://puppylinux.org/main/Overview%20and%20Getting%20Started.htm) или [Void Linux](http://www.voidlinux.eu/). Последний относительно молод и требует неплохих начальных знаний об устройстве дистрибутивов Linux, что стоит принимать во внимание перед установкой.
-
+Для относительно слабых/старых ПК может подойти [Puppy Linux](http://puppylinux.org/main/Overview%20and%20Getting%20Started.htm) или [Void Linux](http://www.voidlinux.eu/).
 ####Какой дистрибутив самый быстрый?
 
 Все примерно одинаковы. Можешь попробовать заменить DE или WM ([пояснение](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9A%D0%B0%D0%BA-%D1%83%D1%81%D0%BA%D0%BE%D1%80%D0%B8%D1%82%D1%8C-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%83)). Если этого недостаточно, то попробуй собрать/скомпилировать программы под свою систему. Проще всего это делается в дистрибутиве [Gentoo](https://www.gentoo.org/), но при желании, возможно в любом.
