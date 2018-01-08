@@ -7,13 +7,13 @@ host-system$ qemu-img create openbsd.img 2G
 Далее, скачиваем установщик самой системы.
 
 ```
-host-system$ ftp http://fastly.cdn.openbsd.org/pub/OpenBSD/6.2/i386/install62.iso
+host-system$ ftp http://fastly.cdn.openbsd.org/pub/OpenBSD/6.2/amd64/install62.iso
 ```
 
 Запускаем виртуалку и штатным образом устанавливаем систему в образ.
 
 ```
-host-system$ qemu-system-i386 -hda openbsd.img -cdrom install62.iso
+host-system$ qemu-system-x86_64 -hda openbsd.img -cdrom install62.iso
 ```
 
 Тыкаем `i` и вдумчиво вчитываемся в каждый пункт.
@@ -42,6 +42,8 @@ host-system# ddrescue openbsd.img /dev/rsd0c -fy
 ```
 
 После этого можно загрузиться на свою флешку и попробовать запустить X-сервер.
+
+> Комментарий: в загрузчике есть возможность выбора ядра, bsd.sp — для одноядерных систем, bsd.rd — для многоядерных.
 
 ```
 live-system$ echo "xterm &\nexec cwm" > .xinitrc
