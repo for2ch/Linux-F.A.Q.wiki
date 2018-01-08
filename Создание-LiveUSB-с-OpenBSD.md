@@ -47,6 +47,5 @@ host-system# ddrescue openbsd.img /dev/rsd0c -fy
 live-system$ echo "xterm &\nexec cwm" > .xinitrc
 live-system$ startx
 ```
-Понец. Наслаждайся супер-медленной системой и береги нервы. =)
 
 > Комментарий: возможно, этот способ покрывает и другие *BSD системы. Тестирование приветствуется.
