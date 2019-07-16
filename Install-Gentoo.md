@@ -249,7 +249,7 @@
 Если хочешь, чтобы при запуске системы сразу запускадся выбранный тобой DE или WM, достаточно подправить 2 файла:
 
 * В `/etc/inittab` пропиши `c1:12345:respawn:/sbin/agetty -a username --noclear 38400 tty1 linux`
-* `cat "[[ $(tty) = "/dev/tty1" ]] && exec startx" > ~/.bash_profile`
+* `cat "[[ $(tty) = '/dev/tty1' ]] && exec startx" > ~/.bash_profile`
 
 Но делай это только когда твоё окружение уже работает и запускается.
 
