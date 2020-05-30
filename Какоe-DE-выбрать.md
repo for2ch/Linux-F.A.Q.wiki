@@ -18,7 +18,7 @@ _добавить пикчи_
 
 #### Unity
 
-Вариация третьегнома от автора [Ubuntu](https://www.google.ru/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CBwQFjAAahUKEwizpaeP-5fJAhUo_HIKHdkSC_g&url=http%3A%2F%2Fwww.ubuntu.com%2F&usg=AFQjCNHf4yS0SxsZMV_usEcMmNsnG5k3Yg&sig2=MaO00u5FsTKmIaifA8D7bg) и, соответственно, основной DE данного дистрибутива. Интересный, многим кажется удобным, но поскольку "Космонавт" использует свои наработки, то может некорректно поддерживать некоторые приложения. В Ubuntu туда интегрирована реклама
+Вариация третьегнома от автора [Ubuntu](https://www.google.ru/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CBwQFjAAahUKEwizpaeP-5fJAhUo_HIKHdkSC_g&url=http%3A%2F%2Fwww.ubuntu.com%2F&usg=AFQjCNHf4yS0SxsZMV_usEcMmNsnG5k3Yg&sig2=MaO00u5FsTKmIaifA8D7bg) ~~и, соответственно, основной DE данного дистрибутива~~ ныне помер и используется только извращенцами, а Ubuntu приняла Gnome 3. Интересный, многим кажется удобным, но поскольку "Космонавт" использует свои наработки, то может некорректно поддерживать некоторые приложения. В Ubuntu туда интегрирована реклама
 
 _пикчи_
 
