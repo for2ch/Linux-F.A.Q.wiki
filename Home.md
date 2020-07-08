@@ -97,7 +97,7 @@ https://wiki.archlinux.org/index.php/EFISTUB
 
 #### Нужна именно та программа.
 
-Если не готов пользоваться аналогами, то попробуй запустить программу в [wine](https://ru.wikipedia.org/wiki/Wine) или [виртуальной машине](https://ru.wikipedia.org/wiki/Виртуальная_машина).
+Если не готов пользоваться аналогами, то попробуй запустить программу в [wine](https://ru.wikipedia.org/wiki/Wine), [proton](https://en.wikipedia.org/wiki/Proton_(software)) или [виртуальной машине](https://ru.wikipedia.org/wiki/Виртуальная_машина).
 
 #### Нет звука, что делать?
 
