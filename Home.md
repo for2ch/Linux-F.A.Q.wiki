@@ -2,11 +2,11 @@
 
 #### Какой дистрибутив Linux самый лучший?
 
-Лучшего нет. Начни с [Linux Mint](http://mintlinux.ru/), [Manjaro](https://manjaro.ru/) или [Calculate](http://www.calculate-linux.org/ru).  Когда освоишь их, можешь попробовать [Gentoo](https://gentoo.org/), [ArchLinux](https://www.archlinux.org), [NixOS](https://nixos.org/), [Slackware](http://www.slackware.com/) или [Void Linux](http://www.voidlinux.eu/). ([Пояснение](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/%D0%94%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D0%B8%D0%B2%D1%8B.md))
+Лучшего нет. Начни с [Linux Mint](http://mintlinux.ru/), [Manjaro](https://manjaro.ru/) или [Calculate](http://www.calculate-linux.org/ru).  Когда освоишь их, можешь попробовать [Gentoo](https://gentoo.org/), [ArchLinux](https://www.archlinux.org), [NixOS](https://nixos.org/), [Slackware](http://www.slackware.com/) или [Void Linux](http://www.voidlinux.eu/). ([Пояснение](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9A%D0%B0%D0%BA%D0%BE%D0%B9-%D0%B4%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D0%B8%D0%B2-%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C))
 
 #### Какой дистрибутив самый быстрый?
 
-Все примерно одинаковы. Можешь попробовать заменить DE или WM ([пояснение](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/%D0%9E%20DE%20%D0%B8%20WM.md)). Если этого недостаточно, то попробуй собрать/скомпилировать программы под свою систему. Проще всего это делается в дистрибутиве [Gentoo](https://www.gentoo.org/) ([ман](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/Gentoo.md)), но при желании, возможно в любом.
+Все примерно одинаковы. Можешь попробовать заменить DE или WM ([пояснение](https://github.com/for2ch/Linux-F.A.Q/wiki/DE-%D0%B8-WM)). Если этого недостаточно, то попробуй собрать/скомпилировать программы под свою систему и с дополнительными оптимизациями. Проще всего это делается в дистрибутиве [Gentoo](https://www.gentoo.org/) ([ман](https://github.com/for2ch/Linux-F.A.Q/wiki/Install-Gentoo)), но при желании, возможно в любом.
 
 Для относительно слабых/старых ПК может подойти [Puppy Linux](http://puppylinux.org/main/Overview%20and%20Getting%20Started.htm) или [Void Linux](http://www.voidlinux.eu/).
 
@@ -18,7 +18,7 @@ Debian: самый забагованый установщик, потенциа
 
 #### Что делать, если всё зависло?
 
-Нажми `Alt+PrtScr+k`. Графическая оболочка перезапустится ([пояснение](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/Magic%20in%20SysRQ.md)).
+Нажми `Alt+PrtScr+k`. Графическая оболочка перезапустится ([пояснение](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%95%D1%81%D0%BB%D0%B8-%D0%B2%D1%81%D1%91-%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%BB%D0%BE)).
 
 #### Как писать по-русски?
 
@@ -53,16 +53,16 @@ EndSection
 
 Да. Рекомендуемые дистрибутивы могут сделать это автоматически.
 Но лучше воспользоваться efibootmgr и сделать efi-stub, таким образом можно будет грузить ядро прямо из uefi без сторонних загрузчиков.
-https://wiki.debian.org/EFIStub
+https://wiki.archlinux.org/index.php/EFISTUB
 
 
-Если хочешь сам, то ознакомься вот с этой [инструкцией](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BF%D0%BE%20%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B5%20%D1%81%20EFI.md).
+Если хочешь сам, то ознакомься вот с этой [инструкцией](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9A%D0%B0%D0%BA-%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%BD%D0%B0-EFI).
 
 #### Как разбить диск.
 
 1. Автоматически;
 
-2. Вручную. Например, так ([пояснение](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%82%D0%BA%D0%B0.md)):
+2. Вручную. Например, так ([пояснение](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9A%D0%B0%D0%BA-%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D1%82%D1%8C-%D0%B4%D0%B8%D1%81%D0%BA)):
 
 | Раздел        | Размер        | ФС          |
 | ------------- | ------------- | ----------- |
@@ -70,32 +70,15 @@ https://wiki.debian.org/EFIStub
 | `/`  | 64Gb  | ext4
 | `/home/`  | Оставшееся место  | ext4
 
-
 #### Нужен ли swap (файл подкачки)?
 
-Да, 4Гб ([пояснение](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/swap.md)).
+Да, 4Гб ([пояснение](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9D%D1%83%D0%B6%D0%B5%D0%BD-%D0%BB%D0%B8-swap)).
 Если RAM 8Gb и больше, то ненужно. Если оконный менеджер легкий, то и 4Gb должно хватить.
 Однако своп нужен для гибернации (suspend to disk), если вместо гибернации используете обычный suspend to RAM то swap не нужен.
 
 #### Мало оперативной памяти?
 
-Если из-за постоянного использования swap-файла страдает отзывчивость системы, то, возможно, стоит попробовать [zram](https://wiki.archlinux.org/index.php/ZRAM#Zram_or_zswap).
-Zram создает сжатое блочное устройство в оперативной памяти, которое можно использовать как swap-файл, т.е.
-выгружаемые страницы будут храниться не на "медленном" диске, а в оперативной памяти в сжатом виде, что требует некоторых затрат процессорного времени.
-
-###### На что обратить внимание при использовании zram
-* На параметр `--priority` у комманды `swapon`
-* На [параметр](https://en.wikipedia.org/wiki/Swappiness) `vm.swappiness`
-
-**Пример**: Для создания одного zram-устройства емкостью _2GiB_ с алгоритмом сжатия _lz4_:
-```
-# modprobe zram
-# echo lz4 > /sys/block/zram0/comp_algorithm
-# echo 2G > /sys/block/zram0/disksize
-# mkswap --label zram0 /dev/zram0
-# swapon --priority 100 /dev/zram0
-```
-_Примечание: # - означает выполнение под root_
+Можешь использовать [zram или uksm](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9C%D0%B0%D0%BB%D0%BE-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B9-%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%B8%3F).
 
 #### Нужна программа.
 
@@ -126,4 +109,4 @@ _Примечание: # - означает выполнение под root_
 
 #### Здесь нет ответа.
 
-Возможно, он найдётся на нашей [вики-страничке](https://github.com/for2ch/Linux-F.A.Q/wiki). Или пришло то самое время спросить в треде.
+Посмотрите другие странички этой вики. Или возможно пришло самое время спросить в треде!
