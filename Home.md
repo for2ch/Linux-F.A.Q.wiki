@@ -2,7 +2,7 @@
 
 #### Какой дистрибутив Linux самый лучший?
 
-Лучшего нет. Начни с [Linux Mint](http://mintlinux.ru/), [Manjaro](https://manjaro.ru/) или [Calculate](http://www.calculate-linux.org/ru).  Когда освоишь их, можешь попробовать [Gentoo](https://gentoo.org/), [ArchLinux](https://www.archlinux.org), [NixOS](https://nixos.org/), [Slackware](http://www.slackware.com/) или [Void Linux](http://www.voidlinux.eu/). ([Пояснение](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9A%D0%B0%D0%BA%D0%BE%D0%B9-%D0%B4%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D0%B8%D0%B2-%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C))
+Лучшего нет. Начни с [Linux Mint](http://mintlinux.ru/), [Manjaro](https://manjaro.ru/) или [Calculate](http://www.calculate-linux.org/ru).  Когда освоишь их, можешь попробовать [Gentoo](https://gentoo.org/), [ArchLinux](https://www.archlinux.org), [NixOS](https://nixos.org/), [Slackware](http://www.slackware.com/) или [Void Linux](http://www.voidlinux.eu/) ([Пояснение](https://github.com/for2ch/Linux-F.A.Q/wiki/%D0%9A%D0%B0%D0%BA%D0%BE%D0%B9-%D0%B4%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D0%B8%D0%B2-%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C)).
 
 #### Какой дистрибутив самый быстрый?
 
