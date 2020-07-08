@@ -2,7 +2,7 @@
 
 #### Какой дистрибутив Linux самый лучший?
 
-Лучшего нет. Начни с [Linux Mint](http://mintlinux.ru/), [Manjaro](https://manjaro.ru/) или [Calculate](http://www.calculate-linux.org/ru).  Когда освоишь их, можешь попробовать [Void Linux](http://www.voidlinux.org/), [ArchLinux](https://www.archlinux.org) или [Gentoo](https://gentoo.org/). ([Пояснение](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/%D0%94%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D0%B8%D0%B2%D1%8B.md))
+Лучшего нет. Начни с [Linux Mint](http://mintlinux.ru/), [Manjaro](https://manjaro.ru/) или [Calculate](http://www.calculate-linux.org/ru).  Когда освоишь их, можешь попробовать [Gentoo](https://gentoo.org/), [ArchLinux](https://www.archlinux.org), [NixOS](https://nixos.org/), [Slackware](http://www.slackware.com/) или [Void Linux](http://www.voidlinux.eu/). ([Пояснение](https://github.com/for2ch/Linux-F.A.Q/blob/master/resources/documets/%D0%94%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D0%B8%D0%B2%D1%8B.md))
 
 #### Какой дистрибутив самый быстрый?
 
@@ -22,9 +22,32 @@ Debian: самый забагованый установщик, потенциа
 
 #### Как писать по-русски?
 
-Введи в терминал `setxkbmap -layout us,ru -option grp:alt_shift_toggle`.
+Выполни`setxkbmap -model pc105 -layout us,ru -option grp:alt_shift_toggle,grp_led`, где `alt_shift` — клавиши переключения. 
 
-Теперь *alt+shift* переключает раскладку. Если не найдёшь в настройках DE, то добавь в автозагрузку.
+Если не найдёшь в настройках DE, то добавь в автозагрузку.
+
+##### В deb-based оно прописывается в ```/etc/default/keyboard```
+```
+XKBMODEL="pc105"
+XKBLAYOUT="us,ru"
+XKBVARIANT=""
+XKBOPTIONS="grp:alt_shift_toggle"
+```
+
+##### В остальных создается файл ```/etc/X11/xorg.conf.d/50-keyboard.conf``` или правится готовый ```xx-evdev.conf```/```xx-libinput.conf```
+
+```
+Section "InputClass"
+    Identifier "keyboard defaults"
+    MatchIsKeyboard "on"
+    Option "XkbModel" "pc105"
+    Option "XkbLayout" "us,ru"
+    Option "XkbVariant" ""
+    Option "XKbOptions" "grp:alt_shift_toggle"
+EndSection
+```
+
+Если у вас есть какие-то части этого конфига, то только допишите начинающееся на **Option**!
 
 #### Могу ли я поставить Linux на EFI?
 
@@ -43,9 +66,10 @@ https://wiki.debian.org/EFIStub
 
 | Раздел        | Размер        | ФС          |
 | ------------- | ------------- | ----------- |
-| `/boot/efi`  | 64Mb  | FAT32
-| `/`  | 40Gb  | ext4
+| `/boot/efi`  | 256Mb  | FAT32
+| `/`  | 64Gb  | ext4
 | `/home/`  | Оставшееся место  | ext4
+
 
 #### Нужен ли swap (файл подкачки)?
 
